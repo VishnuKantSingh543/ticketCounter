@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ticket Counter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Ticket Counter</h1>
+        <h2 id="total" onclick="ticketLeft()">Total Ticket Available :</h2>
+        <div class="counter">   
+            <button id="decrease" onclick="decrease()">-</button>
+            <span id="count">0</span>
+            <button id="increase" onclick="increase()">+</button>
+            <button id="reset" onclick="reset()">Reset</button>
+            <button id="load" onclick="load()">Load</button>
+        </div>
+        <button id="totalSold" onclick="totalSold()">Total Ticket Sold</button>
+        <p id="prevp" onclick="">History : </p>
+        <p id="sold"></p> 
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
